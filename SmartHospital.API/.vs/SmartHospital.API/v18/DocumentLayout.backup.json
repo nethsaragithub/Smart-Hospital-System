@@ -1,0 +1,1061 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\SmartHospital\\SmartHospital.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\smarthospital.api.csproj.lscache||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\smarthospital.api.csproj.lscache||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\smarthospital.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\smarthospital.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\controllers\\patientnotificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\controllers\\patientnotificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\controllers\\pharmacycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\controllers\\pharmacycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\controllers\\doctorappointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\controllers\\doctorappointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\controllers\\admincheckincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\controllers\\admincheckincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\checkindetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\checkindetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\checkinupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\checkinupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\checkinsearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\checkinsearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\controllers\\adminappointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\controllers\\adminappointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\controllers\\patientappointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\controllers\\patientappointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\bookappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\bookappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\controllers\\adminreportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\controllers\\adminreportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\updateappointmentstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\updateappointmentstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\adminappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\adminappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\medicineissuereportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\medicineissuereportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\issuemedicinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\issuemedicinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\medicinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\medicinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\pharmacyprescriptionitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\pharmacyprescriptionitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\pharmacyprescriptiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\pharmacyprescriptiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\models\\medicineissueitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\models\\medicineissueitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\models\\medicineissue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\models\\medicineissue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\models\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\models\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\prescriptionviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\prescriptionviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\createprescriptiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\createprescriptiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\createprescriptionitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\createprescriptionitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\doctorappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\doctorappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\models\\prescriptionitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\models\\prescriptionitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\models\\prescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\models\\prescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\patientappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\patientappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\availabledoctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\availabledoctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\models\\doctoravailability.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\models\\doctoravailability.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\controllers\\adminpharmacystaffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\controllers\\adminpharmacystaffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\updatepharmacystaffdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\updatepharmacystaffdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\createpharmacystaffdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\createpharmacystaffdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\pharmacystafflistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\pharmacystafflistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\controllers\\adminpatientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\controllers\\adminpatientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\createpatientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\createpatientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\updatepatientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\updatepatientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\namespace smarthospital.api.dtos||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\namespace smarthospital.api.dtos||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\patientlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\patientlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\controllers\\admindoctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\controllers\\admindoctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\doctorstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\doctorstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\updatedoctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\updatedoctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\createdoctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\createdoctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\doctorlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\doctorlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\smarthospital.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\smarthospital.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\models\\pharmacystaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\models\\pharmacystaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|c:\\smarthospital\\smarthospital.api\\smarthospital.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE75204-ACFD-4C9B-8631-2BFA90867D03}|SmartHospital.API\\SmartHospital.API.csproj|solutionrelative:smarthospital.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 207,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SmartHospital.API.http",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\SmartHospital.API.http",
+              "RelativeDocumentMoniker": "SmartHospital.API\\SmartHospital.API.http",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\SmartHospital.API.http",
+              "RelativeToolTip": "SmartHospital.API\\SmartHospital.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-13T10:03:09.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PatientNotificationsController.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\PatientNotificationsController.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Controllers\\PatientNotificationsController.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\PatientNotificationsController.cs",
+              "RelativeToolTip": "SmartHospital.API\\Controllers\\PatientNotificationsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:41.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CheckInDetailsDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\CheckInDetailsDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\CheckInDetailsDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\CheckInDetailsDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\CheckInDetailsDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CheckInUpdateDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\CheckInUpdateDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\CheckInUpdateDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\CheckInUpdateDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\CheckInUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\appsettings.json",
+              "RelativeDocumentMoniker": "SmartHospital.API\\appsettings.json",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\appsettings.json",
+              "RelativeToolTip": "SmartHospital.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-13T09:39:42.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SmartHospital.API.csproj.lscache",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\SmartHospital.API.csproj.lscache",
+              "RelativeDocumentMoniker": "SmartHospital.API\\SmartHospital.API.csproj.lscache",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\SmartHospital.API.csproj.lscache",
+              "RelativeToolTip": "SmartHospital.API\\SmartHospital.API.csproj.lscache",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-13T10:03:16.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CheckInSearchDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\CheckInSearchDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\CheckInSearchDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\CheckInSearchDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\CheckInSearchDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\Notification.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Models\\Notification.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\Notification.cs",
+              "RelativeToolTip": "SmartHospital.API\\Models\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "SmartHospital.API\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminCheckInController.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\AdminCheckInController.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Controllers\\AdminCheckInController.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\AdminCheckInController.cs",
+              "RelativeToolTip": "SmartHospital.API\\Controllers\\AdminCheckInController.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAiwHwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DoctorAppointmentsController.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\DoctorAppointmentsController.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Controllers\\DoctorAppointmentsController.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\DoctorAppointmentsController.cs",
+              "RelativeToolTip": "SmartHospital.API\\Controllers\\DoctorAppointmentsController.cs",
+              "ViewState": "AgIAAPsAAAAAAAAAAAAiwBYBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PharmacyController.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\PharmacyController.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Controllers\\PharmacyController.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\PharmacyController.cs",
+              "RelativeToolTip": "SmartHospital.API\\Controllers\\PharmacyController.cs",
+              "ViewState": "AgIAACABAAAAAAAAAAAiwDsBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Program.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Program.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Program.cs",
+              "RelativeToolTip": "SmartHospital.API\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAC8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\Appointment.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Models\\Appointment.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\Appointment.cs",
+              "RelativeToolTip": "SmartHospital.API\\Models\\Appointment.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PatientAppointmentsController.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\PatientAppointmentsController.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Controllers\\PatientAppointmentsController.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\PatientAppointmentsController.cs",
+              "RelativeToolTip": "SmartHospital.API\\Controllers\\PatientAppointmentsController.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAkwNMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminAppointmentsController.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\AdminAppointmentsController.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Controllers\\AdminAppointmentsController.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\AdminAppointmentsController.cs",
+              "RelativeToolTip": "SmartHospital.API\\Controllers\\AdminAppointmentsController.cs",
+              "ViewState": "AgIAANoAAAAAAAAAAAAcwPQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\Doctor.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Models\\Doctor.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\Doctor.cs",
+              "RelativeToolTip": "SmartHospital.API\\Models\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Services\\IEmailService.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Services\\IEmailService.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Services\\IEmailService.cs",
+              "RelativeToolTip": "SmartHospital.API\\Services\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Services\\EmailService.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Services\\EmailService.cs",
+              "RelativeToolTip": "SmartHospital.API\\Services\\EmailService.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAiwFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminReportsController.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\AdminReportsController.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Controllers\\AdminReportsController.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\AdminReportsController.cs",
+              "RelativeToolTip": "SmartHospital.API\\Controllers\\AdminReportsController.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAcwLwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MedicineIssueReportDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\MedicineIssueReportDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\MedicineIssueReportDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\MedicineIssueReportDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\MedicineIssueReportDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA4wCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UpdateAppointmentStatusDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\UpdateAppointmentStatusDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\UpdateAppointmentStatusDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\UpdateAppointmentStatusDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\UpdateAppointmentStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BookAppointmentDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\BookAppointmentDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\BookAppointmentDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\BookAppointmentDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\BookAppointmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AdminAppointmentDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\AdminAppointmentDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\AdminAppointmentDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\AdminAppointmentDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\AdminAppointmentDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IssueMedicineDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\IssueMedicineDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\IssueMedicineDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\IssueMedicineDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\IssueMedicineDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MedicineDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\MedicineDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\MedicineDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\MedicineDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\MedicineDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PharmacyPrescriptionItemDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\PharmacyPrescriptionItemDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\PharmacyPrescriptionItemDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\PharmacyPrescriptionItemDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\PharmacyPrescriptionItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PharmacyPrescriptionDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\PharmacyPrescriptionDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\PharmacyPrescriptionDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\PharmacyPrescriptionDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\PharmacyPrescriptionDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MedicineIssueItem.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\MedicineIssueItem.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Models\\MedicineIssueItem.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\MedicineIssueItem.cs",
+              "RelativeToolTip": "SmartHospital.API\\Models\\MedicineIssueItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MedicineIssue.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\MedicineIssue.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Models\\MedicineIssue.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\MedicineIssue.cs",
+              "RelativeToolTip": "SmartHospital.API\\Models\\MedicineIssue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Medicine.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\Medicine.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Models\\Medicine.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\Medicine.cs",
+              "RelativeToolTip": "SmartHospital.API\\Models\\Medicine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CreatePrescriptionItemDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\CreatePrescriptionItemDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\CreatePrescriptionItemDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\CreatePrescriptionItemDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\CreatePrescriptionItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CreatePrescriptionDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\CreatePrescriptionDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\CreatePrescriptionDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\CreatePrescriptionDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\CreatePrescriptionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PrescriptionViewDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\PrescriptionViewDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\PrescriptionViewDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\PrescriptionViewDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\PrescriptionViewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DoctorAppointmentDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\DoctorAppointmentDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\DoctorAppointmentDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\DoctorAppointmentDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\DoctorAppointmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PrescriptionItem.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\PrescriptionItem.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Models\\PrescriptionItem.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\PrescriptionItem.cs",
+              "RelativeToolTip": "SmartHospital.API\\Models\\PrescriptionItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Prescription.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\Prescription.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Models\\Prescription.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\Prescription.cs",
+              "RelativeToolTip": "SmartHospital.API\\Models\\Prescription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AvailableDoctorDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\AvailableDoctorDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\AvailableDoctorDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\AvailableDoctorDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\AvailableDoctorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DoctorAvailability.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\DoctorAvailability.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Models\\DoctorAvailability.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\DoctorAvailability.cs",
+              "RelativeToolTip": "SmartHospital.API\\Models\\DoctorAvailability.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PatientAppointmentDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\PatientAppointmentDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\PatientAppointmentDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\PatientAppointmentDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\PatientAppointmentDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AdminPharmacyStaffController.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\AdminPharmacyStaffController.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Controllers\\AdminPharmacyStaffController.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\AdminPharmacyStaffController.cs",
+              "RelativeToolTip": "SmartHospital.API\\Controllers\\AdminPharmacyStaffController.cs",
+              "ViewState": "AgIAAOEAAAAAAAAAAAA4wPwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CreatePharmacyStaffDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\CreatePharmacyStaffDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\CreatePharmacyStaffDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\CreatePharmacyStaffDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\CreatePharmacyStaffDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "PharmacyStaffListDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\PharmacyStaffListDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\PharmacyStaffListDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\PharmacyStaffListDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\PharmacyStaffListDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "UpdatePharmacyStaffDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\UpdatePharmacyStaffDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\UpdatePharmacyStaffDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\UpdatePharmacyStaffDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\UpdatePharmacyStaffDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CreatePatientDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\CreatePatientDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\CreatePatientDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\CreatePatientDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\CreatePatientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AdminPatientsController.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\AdminPatientsController.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Controllers\\AdminPatientsController.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\AdminPatientsController.cs",
+              "RelativeToolTip": "SmartHospital.API\\Controllers\\AdminPatientsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "UpdatePatientDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\UpdatePatientDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\UpdatePatientDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\UpdatePatientDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\UpdatePatientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "namespace SmartHospital.API.DTOs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\namespace SmartHospital.API.DTOs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\namespace SmartHospital.API.DTOs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\namespace SmartHospital.API.DTOs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\namespace SmartHospital.API.DTOs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-13T09:39:42.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "PatientListDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\PatientListDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\PatientListDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\PatientListDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\PatientListDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "AdminDoctorsController.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\AdminDoctorsController.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Controllers\\AdminDoctorsController.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\AdminDoctorsController.cs",
+              "RelativeToolTip": "SmartHospital.API\\Controllers\\AdminDoctorsController.cs",
+              "ViewState": "AgIAAOwAAAAAAAAAAAAiwAcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "DoctorStatusDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\DoctorStatusDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\DoctorStatusDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\DoctorStatusDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\DoctorStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "UpdateDoctorDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\UpdateDoctorDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\UpdateDoctorDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\UpdateDoctorDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\UpdateDoctorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CreateDoctorDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\CreateDoctorDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\CreateDoctorDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\CreateDoctorDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\CreateDoctorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "DoctorListDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\DoctorListDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\DoctorListDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\DoctorListDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\DoctorListDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "SmartHospital.API\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAiwEwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Services\\TokenService.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Services\\TokenService.cs",
+              "RelativeToolTip": "SmartHospital.API\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA4wC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Services\\ITokenService.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Services\\ITokenService.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Services\\ITokenService.cs",
+              "RelativeToolTip": "SmartHospital.API\\Services\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\AuthResponseDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\AuthResponseDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "SmartHospital.API\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "SmartHospital.API.csproj",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\SmartHospital.API.csproj",
+              "RelativeDocumentMoniker": "SmartHospital.API\\SmartHospital.API.csproj",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\SmartHospital.API.csproj",
+              "RelativeToolTip": "SmartHospital.API\\SmartHospital.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-13T09:39:42.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "SmartHospital.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAiwKkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "PharmacyStaff.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\PharmacyStaff.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Models\\PharmacyStaff.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\PharmacyStaff.cs",
+              "RelativeToolTip": "SmartHospital.API\\Models\\PharmacyStaff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Models\\Patient.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\Patient.cs",
+              "RelativeToolTip": "SmartHospital.API\\Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "SmartHospital.API\\Models\\User.cs",
+              "ToolTip": "C:\\SmartHospital\\SmartHospital.API\\SmartHospital.API\\Models\\User.cs",
+              "RelativeToolTip": "SmartHospital.API\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:42.443Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

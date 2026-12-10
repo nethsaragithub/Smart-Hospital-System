@@ -1,0 +1,4 @@
+Admin: admin@hospital.com / Admin@123
+Doctor: nimal.doctor@hospital.com / Doctor@123
+Patient: kamal.patient@gmail.com / Patient@123
+Pharmacy: pharmacy@hospital.com / Pharmacy@123
